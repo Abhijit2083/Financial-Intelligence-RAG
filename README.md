@@ -104,10 +104,6 @@ Source Attribution
 
 ## Installation
 
-```bash
-pip install -r requirements.txt
-```
-
 Start Ollama:
 
 ```bash
